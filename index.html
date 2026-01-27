@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooksphera | Dynamic Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-theme">
+
+    <nav class="navbar">
+        <div class="logo">COOK<span>SPHERA</span></div>
+        <div class="nav-right">
+            <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+            <a href="https://youtube.com/@YourChannel" target="_blank" class="yt-link">
+                <i class="fab fa-youtube"></i> YouTube
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay">
+            <h1>🍽️ Every Dish, One Sphere.</h1>
+            <p>Master the art of cooking with our dynamic recipe collection.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h4>14+</h4>
+                    <p>Recipes</p>
+                </div>
+                <div class="stat">
+                    <h4>6</h4>
+                    <p>Cuisines</p>
+                </div>
+                <div class="stat">
+                    <h4>100%</h4>
+                    <p>Delicious</p>
+                </div>
+            </div>
+            <button class="cta-btn" onclick="document.querySelector('.filter-wrap').scrollIntoView({behavior: 'smooth'})">
+                Explore Recipes <i class="fas fa-arrow-down"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="filter-wrap">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+            <button class="filter-btn" data-filter="lunch">Lunch/Dinner</button>
+            <button class="filter-btn" data-filter="dessert">Dessert</button>
+            <button class="filter-btn" data-filter="indian">Indian</button>
+            <button class="filter-btn" data-filter="italian">Italian</button>
+            <button class="filter-btn" data-filter="asian">Asian</button>
+            <button class="filter-btn" data-filter="mexican">Mexican</button>
+        </div>
+
+        <div class="recipe-grid" id="recipe-grid">
+            <!-- Breakfast -->
+            <div class="recipe-card" data-category="breakfast">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Breakfast</span>
+                    <h3>Avocado Zen Toast</h3>
+                    <p>Start your morning with a splash of green energy.</p>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-fire"></i> 280 cal</span>
+                        <span><i class="fas fa-clock"></i> 10 min</span>
+                    </div>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Bread, Avocado, Lemon, Salt, Pepper, Red Pepper Flakes</p>
+                        <a href="https://www.youtube.com/results?search_query=avocado+toast+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" data-category="breakfast">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Breakfast</span>
+                    <h3>Protein Pancakes</h3>
+                    <p>Fluffy pancakes loaded with protein for muscle building.</p>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-fire"></i> 380 cal</span>
+                        <span><i class="fas fa-clock"></i> 20 min</span>
+                    </div>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Eggs, Oats, Protein Powder, Honey, Berries</p>
+                        <a href="https://www.youtube.com/results?search_query=protein+pancakes+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch/Dinner -->
+            <div class="recipe-card" data-category="lunch">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=500');"></div>
+                <div class="card-contenmeta">
+                        <span><i class="fas fa-fire"></i> 420 cal</span>
+                        <span><i class="fas fa-clock"></i> 15 min</span>
+                    </div>
+                    <div class="recipe-t">
+                    <span class="tag">Lunch</span>
+                    <h3>Sphera Salad Bowl</h3>
+                    <p>A mix of protein and fresh veggies for the busy afternoon.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Greens, Chicken, Cherry Tomatoes, Cucumber, Dressing</p>
+                        <a href="https://www.youtube.com/results?search_query=healthy+salad+bowl+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" data-category="lunch">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=500');"></div>
+                <div class="card-contenmeta">
+                        <span><i class="fas fa-fire"></i> 520 cal</span>
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                    </div>
+                    <div class="recipe-t">
+                    <span class="tag">Lunch</span>
+                    <h3>Grilled Fish Delight</h3>
+                    <p>Perfectly grilled salmon with lemon and herbs.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Salmon Fillet, Lemon, Garlic, Dill, Olive Oil</p>
+                        <a href="https://www.youtube.com/results?search_query=grilled+salmon+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+meta">
+                        <span><i class="fas fa-fire"></i> 680 cal</span>
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                    </div>
+                    <div class="recipe-
+            <!-- Dessert -->
+            <div class="recipe-card" data-category="dessert">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Dessert</span>
+                    <h3>Lava Chocolate Sphere</h3>
+                    <p>A decadent finish to any meal. Molten and rich.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Dark Chocolate, Butter, Eggs, Sugar, Flour</p>
+                        <a href="https://www.youtube.com/results?search_query=chocolate+lava+cake+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>meta">
+                        <span><i class="fas fa-fire"></i> 450 cal</span>
+                        <span><i class="fas fa-clock"></i> 45 min</span>
+                    </div>
+                    <div class="recipe-
+
+            <div class="recipe-card" data-category="dessert">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Dessert</span>
+                    <h3>Cheesecake Dream</h3>
+                    <p>Creamy and smooth cheesecake with berry topping.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Cream Cheese, Graham Cracker, Sugar, Berries</p>
+                        <a href="https://www.youtube.com/results?search_query=homemade+cheesecake+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+meta">
+                        <span><i class="fas fa-fire"></i> 480 cal</span>
+                        <span><i class="fas fa-clock"></i> 40 min</span>
+                    </div>
+                    <div class="recipe-
+            <!-- Indian Cuisine -->
+            <div class="recipe-card" data-category="indian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1612874742237-6526221fcf4f?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Indian</span>
+                    <h3>Butter Chicken Masala</h3>
+                    <p>Creamy and aromatic Indian curry with tender chicken.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingrmeta">
+                        <span><i class="fas fa-fire"></i> 580 cal</span>
+                        <span><i class="fas fa-clock"></i> 50 min</span>
+                    </div>
+                    <div class="recipe-edients:</strong> Chicken, Cream, Tomato, Ginger-Garlic, Spices</p>
+                        <a href="https://www.youtube.com/results?search_query=butter+chicken+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" data-category="indian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1601050915589-9c8016266975?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Indian</span>
+                    <h3>Biryani Paradise</h3>
+                    <p>Fragrant basmati rice layered with spiced meat.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Basmati Rice, Meat, Yogurt, Spices, Saffron</p>
+                        <a href="https:meta">
+                        <span><i class="fas fa-fire"></i> 620 cal</span>
+                        <span><i class="fas fa-clock"></i> 20 min</span>
+                    </div>
+                    <div class="recipe-//www.youtube.com/results?search_query=chicken+biryani+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Italian Cuisine -->
+            <div class="recipe-card" data-category="italian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1621996346565-431f63602f41?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Imeta">
+                        <span><i class="fas fa-fire"></i> 700 cal</span>
+                        <span><i class="fas fa-clock"></i> 35 min</span>
+                    </div>
+                    <div class="recipe-talian</span>
+                    <h3>Classic Carbonara</h3>
+                    <p>Silky pasta with pancetta and creamy Pecorino sauce.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Spaghetti, Eggs, Pancetta, Pecorino, Black Pepper</p>
+                        <a href="https://www.youtube.com/results?search_query=carbonara+pasta+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" data-category="italian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Italian</span>
+                    <h3>Margherita Pizzmeta">
+                        <span><i class="fas fa-fire"></i> 420 cal</span>
+                        <span><i class="fas fa-clock"></i> 35 min</span>
+                    </div>
+                    <div class="recipe-a</h3>
+                    <p>Traditional pizza with tomato, mozzarella, and basil.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Dough, Tomato, Mozzarella, Basil, Olive Oil</p>
+                        <a href="https://www.youtube.com/results?search_query=margherita+pizza+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asian Cuisine -->meta">
+                        <span><i class="fas fa-fire"></i> 350 cal</span>
+                        <span><i class="fas fa-clock"></i> 18 min</span>
+                    </div>
+                    <div class="recipe-
+            <div class="recipe-card" data-category="asian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Asian</span>
+                    <h3>Thai Green Curry</h3>
+                    <p>Spicy and aromatic coconut curry with chicken.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Chicken, Coconut Milk, Green Curry Paste, Vegetables</p>
+                        <a href="https://www.youtube.com/results?search_query=thai+green+curry+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" dameta">
+                        <span><i class="fas fa-fire"></i> 550 cal</span>
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                    </div>
+                    <div class="recipe-ta-category="asian">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561341?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Asian</span>
+                    <h3>Honey Soy Stir Fry</h3>
+                    <p>Quick and delicious stir-fried vegetables with meat.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Meat, Vegetables, Soy Sauce, Honey, Garlic</p>
+                        <a href="https://www.youtube.com/results?search_query=stir+fry+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>meta">
+                        <span><i class="fas fa-fire"></i> 600 cal</span>
+                        <span><i class="fas fa-clock"></i> 40 min</span>
+                    </div>
+                    <div class="recipe-
+                </div>
+            </div>
+
+            <!-- Mexican Cuisine -->
+            <div class="recipe-card" data-category="mexican">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1562535503-2c440db8ce83?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Mexican</span>
+                    <h3>Spicy Tacos Al Pastor</h3>
+                    <p>Marinated pork with pineapple in warm tortillas.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Pork, Tortillas, Pineapple, Spices, Cilantro</p>
+                        <a href="https://www.youtube.com/results?search_query=tacos+al+pastor+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card" data-category="mexican">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1565958011504-4b90570e550d?q=80&w=500');"></div>
+                <div class="card-content">
+                    <span class="tag">Mexican</span>
+                    <h3>Enchiladas Verdes</h3>
+                    <p>Rolled tortillas with green sauce and cheese filling.</p>
+                    <div class="recipe-details">
+                        <p><strong>Ingredients:</strong> Tortillas, Chicken, Green Sauce, Cheese, Sour Cream</p>
+                        <a href="https://www.youtube.com/results?search_query=enchiladas+verdes+recipe" target="_blank" class="yt-btn"><i class="fab fa-youtube"></i> Tutorial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created for the Cooksphera Community &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
